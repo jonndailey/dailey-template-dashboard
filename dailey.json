@@ -1,0 +1,9 @@
+{
+  "name": "Internal Dashboard",
+  "description": "Analytics dashboard with charts, data tables, user management, and activity log",
+  "icon": "bar-chart",
+  "category": "tools",
+  "services": { "database": true, "auth": false },
+  "repo": "https://github.com/jonndailey/dailey-template-dashboard.git",
+  "branch": "main"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dailey-template-dashboard",
+  "version": "1.0.0",
+  "description": "Analytics dashboard with charts, data tables, user management, and activity log",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0"
+  }
+}
